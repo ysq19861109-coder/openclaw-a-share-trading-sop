@@ -123,6 +123,10 @@ openclaw-a-share-trading-sop/
 ├── skills/
 │   ├── a-share-trading-sop/
 │   └── a-share-skill-builder/
+├── examples/
+│   ├── output-example.md
+│   └── quickstart.md
+├── CONTRIBUTING.md
 ├── README.md
 ├── LICENSE
 └── .gitignore
@@ -130,32 +134,34 @@ openclaw-a-share-trading-sop/
 
 ---
 
-## 怎么用
+## 快速开始
 
-### 方式一：直接复制到本地 OpenClaw workspace
+### 1. Clone
+
+```bash
+git clone https://github.com/ysq19861109-coder/openclaw-a-share-trading-sop.git
+cd openclaw-a-share-trading-sop
+```
+
+### 2. 复制到本地 OpenClaw workspace
 
 ```bash
 cp -R skills/a-share-trading-sop ~/.openclaw/workspace/skills/
 cp -R skills/a-share-skill-builder ~/.openclaw/workspace/skills/
 ```
 
-然后你就可以在自己的 OpenClaw 环境里继续接：
-- cron
-- wecom
-- 数据源
-- 自定义脚本
+### 3. 继续改造
 
----
+建议先做一件事跑通：
+- 盘前分析
+- 卖点提醒
+- 收盘复盘
 
-### 方式二：把它当模板改造
+先跑通一个，再扩展其他模块。
 
-如果你不完全照搬，也可以直接把这个仓库当模板：
-
-- 改自己的 skill 名
-- 改自己的操盘 SOP
-- 改自己的 cron 调度
-- 改自己的消息推送方式
-- 改自己的数据源接入方式
+详细说明见：
+- [Quick Start](examples/quickstart.md)
+- [Output Example](examples/output-example.md)
 
 ---
 
@@ -200,6 +206,9 @@ cp -R skills/a-share-skill-builder ~/.openclaw/workspace/skills/
 4. 增加 output examples
 5. 增加更通用的安装说明
 6. 增加 cron 配置模板
+
+如果你愿意参与，见：
+- [Contributing](CONTRIBUTING.md)
 
 ---
 
